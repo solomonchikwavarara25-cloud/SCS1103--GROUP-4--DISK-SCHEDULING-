@@ -108,7 +108,30 @@ The project follows six activities:
    such as total head movement, average movement per
    request, execution time and requests completed.
 
-6. Communication:
+The project evaluates FCFS, SSTF and SCAN using the
+same disk request sequences to ensure a fair comparison.
+
+FCFS is used as the baseline algorithm.
+
+Each algorithm will be evaluated using the following
+performance measures:
+
+1. Total Head Movement:
+   Measures the total distance travelled by the disk head.
+   Lower movement indicates better performance in the
+   simplified model.
+
+2. Average Head Movement:
+   Measures the average distance travelled per request.
+
+3. Execution Time:
+   Measures how long the algorithm takes to process
+   the requests in the simulator.
+
+4. Requests Completed:
+   Measures the number of requests successfully processed.
+
+7. Communication:
    Present the findings through the research report,
    GitHub repository and group presentation.
 ## Development tools
