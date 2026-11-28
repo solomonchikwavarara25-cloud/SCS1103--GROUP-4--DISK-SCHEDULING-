@@ -58,6 +58,7 @@ https://ftp.pdl.cmu.edu/pub/datasets/Baleen24/
 
 
 ### Why This Dataset?
+The dataset provides recorded storage workloads that can be used to simulate storage request patterns rather than relying entirely on random data.
 
 
 ### Dataset Limitations
