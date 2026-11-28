@@ -19,7 +19,7 @@
 |Shalom Chihwenga |N02649597S |shalomc7 | Group leader and writer |
 | Tadiwa Manzunzo| N02645209Y |ManzunzoTadiwa| system designer|
 | Tafadzwa Chikuvire| N02651103C | tafadzwachikuvireg| Research|
-| Member 4 | To be filled | To be filled | Programmer |
+| Mbaliyethu B Ncube | N02421972V| Mbaliyethu05 | Researcher |
 
 ## Research Question: 
 How can different hard disk scheduling algorithms affect the time taken to retrieve university information from a simulated disk?
@@ -61,7 +61,14 @@ https://ftp.pdl.cmu.edu/pub/datasets/Baleen24/
 
 
 ### Dataset Limitations
+The dataset does not provide actual physical disk
+cylinder positions or university student records.
+Therefore, the mapped cylinder positions are estimates
+used for simulation.
 
+The results represent comparisons within a simplified
+disk model and do not represent actual university
+computer performance.
 
 ## Methodology
 This project uses the Design Science Research (DSR)
