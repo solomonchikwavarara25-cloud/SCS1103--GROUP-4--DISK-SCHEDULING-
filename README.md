@@ -55,6 +55,14 @@ Dataset source:
 https://ftp.pdl.cmu.edu/pub/datasets/Baleen24/
 
 ### Data Preparation
+The dataset will be processed using Python.
+
+- Keep GET/read operations only.
+- Remove incomplete records.
+- Sort requests by time.
+- Select the first 1,000 requests.
+- Map storage block positions to simplified
+  cylinder numbers between 0 and 199.
 
 
 ### Why This Dataset?
