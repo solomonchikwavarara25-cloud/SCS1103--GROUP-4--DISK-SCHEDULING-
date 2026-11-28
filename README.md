@@ -133,7 +133,6 @@ The simulator follows this process:
 7. Display comparison tables and graphs.
 ## Evaluation
 ## Testing Procedure
-### Testing Procedure
 
 - Prepare ten request sequences for each workload.
 - Run FCFS, SSTF and SCAN using identical inputs.
