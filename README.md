@@ -133,6 +133,21 @@ The simulator follows this process:
 7. Display comparison tables and graphs.
 ## Evaluation
 ## Testing Procedure
+### Testing Procedure
+
+- Prepare ten request sequences for each workload.
+- Run FCFS, SSTF and SCAN using identical inputs.
+- Use the same initial disk-head position.
+- Record the performance measurements.
+- Compare the results using tables and graphs.
+- Verify calculations against manually worked examples.### Testing Procedure
+
+- Prepare ten request sequences for each workload.
+- Run FCFS, SSTF and SCAN using identical inputs.
+- Use the same initial disk-head position.
+- Record the performance measurements.
+- Compare the results using tables and graphs.
+- Verify calculations against manually worked examples.
 ## Baseline and Success Criteria
 FCFS serves as the baseline for comparing the
 performance of SSTF and SCAN.
